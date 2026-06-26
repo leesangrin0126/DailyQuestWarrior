@@ -125,3 +125,21 @@ DailyQuestWarrior/
     ├── samurai_cat_attack_normal.png
     ├── samurai_cat_idle_draw_ready.png
     └── wooden_dummy.png
+```
+
+## 🚀 How to Run
+
+1. Download or clone this repository.
+2. Open `index.html` in a web browser.
+3. Start adding and completing quests.
+
+No additional installation is required.
+
+## 📖 Purpose
+
+This project was created as a web programming project.  
+The goal was to build a todo list application and improve it with interactive RPG-style game elements using HTML, CSS, and JavaScript.
+
+## 👤 Author
+
+CS at PKNU, South Korea.
